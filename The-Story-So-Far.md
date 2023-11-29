@@ -1,0 +1,1 @@
+A library of compounds was purchased from [Asinex](https://www.asinex.com) and the high throughput screening was performed by NCCU BRITE team.
