@@ -17,8 +17,8 @@ A mathematical cut-off point was determined to be at 36 % inhibition, giving a t
 Compounds were tested on two biochemical assays (unwinding and ADP-glo) and on the antiviral assay - [results here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/tree/main/Raw%20Data/UNC%20Compounds%20Data).
 
 The two molecules that stand out are:
-* RA-0009735 (Cc1ccc(cc1)S(Nc1ccc(c(c1)Sc1nc[nH]n1)O)(=O)=O)
-* RA-0020031 (Cc1ccc(C)c(c1)n1c(COc2cccc3ccccc23)nnc1SCC(N)=O)
+* RA-0009735: (Cc1ccc(cc1)S(Nc1ccc(c(c1)Sc1nc[nH]n1)O)(=O)=O)
+* RA-0020031: (Cc1ccc(C)c(c1)n1c(COc2cccc3ccccc23)nnc1SCC(N)=O)
 
 ![Image](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Figures/TwoPotentialHits_Asinex_1.jpeg)
 
