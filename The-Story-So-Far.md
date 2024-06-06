@@ -26,7 +26,7 @@ The two molecules that stand out are:
 
 ## Compounds selected by UCL
 
-The 16 compounds were tested on the antiviral assay -> no hits were found - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/EXP0139_HelicaseCompounds_CHKV_VEEV_nLuc_Viability_CTG_JDS.pdf). Biochemical data pending.
+The 16 compounds were tested on the antiviral assay -> no hits were found - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/EXP0139_HelicaseCompounds_CHKV_VEEV_nLuc_Viability_CTG_JDS.pdf). __UPDATE__: Unwinding data did not identify any hits - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/AViDDUCL-0006_EXP-0154_CHIKV%20nsP2%20Unwinding_AViDD_Project5_20240509.pdf). ADP-glo data pending.
 
 
 # Remaining 59 plates 
@@ -51,3 +51,7 @@ Upon analysis of SAR present in the HTS, it was revealed that the ether bridge b
 Taken this information in consideration, a set of analogues have been ordered and some others are currently being synthethised. The goal is to assess how important the naphthalene is or other moieties are tolerated. Some exploring of the phenyl ring substitutions is also explored and the expansion on the amide too.
 
 ![Image](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Figures/20031_Analogues_UCL.jpeg)
+
+# Analysis of all HTS data
+
+The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These we purchased and we are waiting for the delivery. 
