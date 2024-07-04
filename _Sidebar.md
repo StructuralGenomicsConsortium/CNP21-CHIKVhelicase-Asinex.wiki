@@ -9,7 +9,7 @@
 
 ### Structure-Activity Relationships
 
-[[RA-0020031]]
+[RA-0020031](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/wiki/RA%E2%80%900020031)
 
 
 ### Synthetic Chemistry
