@@ -26,7 +26,11 @@ The two molecules that stand out are:
 
 ## Compounds selected by UCL
 
-The 16 compounds were tested on the antiviral assay -> no hits were found - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/EXP0139_HelicaseCompounds_CHKV_VEEV_nLuc_Viability_CTG_JDS.pdf). __UPDATE__: Unwinding data did not identify any hits - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/AViDDUCL-0006_EXP-0154_CHIKV%20nsP2%20Unwinding_AViDD_Project5_20240509.pdf). ADP-glo data pending.
+The 16 compounds were tested on the antiviral assay -> no hits were found - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/EXP0139_HelicaseCompounds_CHKV_VEEV_nLuc_Viability_CTG_JDS.pdf).
+
+__UPDATE__: Unwinding data did not identify any hits - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/AViDDUCL-0006_EXP-0154_CHIKV%20nsP2%20Unwinding_AViDD_Project5_20240509.pdf).
+
+__UPDATE__: ADP-glo data showed one compound with potent biochemical activity. RA-0020685 has an IC50 of 1.425 microM, however there is no indication of activity in the antiviral assays - ADP-glo [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Raw%20Data/EXP-0154_CHIKV_nsP2_ADPGlo_AViDDUCL-0006_20240625.pdf)
 
 
 # Remaining 59 plates 
@@ -54,4 +58,4 @@ Taken this information in consideration, a set of analogues have been ordered an
 
 # Analysis of all HTS data
 
-The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These we purchased and we are waiting for the delivery. 
+The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These we purchased and we are waiting for the delivery.
