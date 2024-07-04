@@ -13,5 +13,5 @@ The reaction schemes below show the synthesis of three analogues of RA-0020031
 Another compound from the HTS showed potent inhibition of CHIKV nsp2 helicase, which also contains a triazole core. The synthesis is shown below.
 
 <p align="left">
-  <img width="640" height="489.6" src="https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Figures/RA-0117029_Synthesis.jpeg">
+  <img width="565.6" height="428.4" src="https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Figures/RA-0117029_Synthesis.jpeg">
 </p>
