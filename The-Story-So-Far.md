@@ -58,4 +58,4 @@ Taken this information in consideration, a set of analogues have been ordered an
 
 # Analysis of all HTS data
 
-The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These we purchased and we are waiting for the delivery.
+The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These were purchased and we are waiting for the delivery.
