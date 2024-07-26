@@ -59,3 +59,7 @@ Taken this information in consideration, a set of analogues have been ordered an
 # Analysis of all HTS data
 
 The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These were purchased and we are waiting for the delivery.
+
+### UPDATE 26/07/2024
+
+8 repurchased compounds and 6 analogues of RA-0020031 have been tested on both biochemical assays - [data here](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/tree/main/Raw%20Data/20240726). Antiviral data is still pending.
