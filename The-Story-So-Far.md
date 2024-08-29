@@ -58,6 +58,6 @@ Taken this information in consideration, a set of analogues have been ordered an
 
 # Analysis of all HTS data
 
-The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These eight compounds were repurchased and another one made in-house (plus an analogue). Data below.
+The data collected from the high throughput assay was analysed again, removing PAINS and considering the [AViDD rules](https://openlabnotebooks.org/avidd-filters-compound-filtering-sop-for-hit-to-lead/) another 8 compounds were selected for retesting. These eight compounds were repurchased and another one made in-house (plus an analogue). Data below and on this [folder](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/tree/main/Raw%20Data/20240726).
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP21-CHIKVhelicase-Asinex/blob/main/Figures/Asinex-ThirdRepurchased.jpeg)
